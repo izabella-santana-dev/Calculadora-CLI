@@ -22,7 +22,7 @@ Uma calculadora de linha de comando desenvolvida em Python como projeto de estud
 Clone o repositório:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/izabella-santana-dev/Calculadora-CLI.git
 ```
 
 Entre na pasta do projeto e execute:
